@@ -280,13 +280,6 @@ Through this project, I explored how `StandardScaler` works and how visualizatio
 
 Understanding these preprocessing techniques provides a strong foundation for building reliable Machine Learning models.
 
-## Author
-
-**Mani Ratan**
-
-- GitHub: https://github.com/mani787060
-- Kaggle: https://www.kaggle.com/mani787060
-- LinkedIn: https://www.linkedin.com/in/mani-ratan-159963289
-
+---
 
 If you find this project useful, consider giving the repository a ⭐.
