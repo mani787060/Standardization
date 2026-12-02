@@ -288,8 +288,5 @@ Understanding these preprocessing techniques provides a strong foundation for bu
 - Kaggle: https://www.kaggle.com/mani787060
 - LinkedIn: https://www.linkedin.com/in/mani-ratan-159963289
 
-## Repository
-
-[https://github.com/mani787060/Standardization](https://github.com/mani787060/Standardization)
 
 If you find this project useful, consider giving the repository a ⭐.
